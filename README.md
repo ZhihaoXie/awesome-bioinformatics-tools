@@ -311,7 +311,6 @@ Gassst -d tmp.fna -i gene_primer_out/Microcystis_aeruginosa.eryG_2.Microcystis_a
 - Picard：[Picard](http://broadinstitute.github.io/picard/) - [备用地址](https://github.com/broadinstitute/picard)：java程序
 - SpeedSeq：[SpeedSeq](https://github.com/hall-lab/speedseq) - 由华盛顿大学医学院等机构的研究人员开发。它利用低成本的服务器，在短短的13小时内即可完成50x人类基因组的比对、变异检测和功能注释。这解决了目前WGS生物信息学的瓶颈。可应用于WGS、WES、panel测序数据。
   SpeedSeq[文献](http://www.nature.com/nmeth/journal/v12/n10/full/nmeth.3505.html)
-  可[参考](http://www.biotrainee.com/thread-338-1-1.html)
 - Sequence Variant Analyzer：[Sequence Variant Analyzer](http://www.svaproject.org) - 在基因组背景下显示变异
 - HugeSeq：[HugeSeq](https://github.com/StanfordBioinformatics/HugeSeq) - 结构变异的pipeline
   [参考](http://blog.csdn.net/alex6plus7/article/details/50236375)
