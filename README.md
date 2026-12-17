@@ -323,6 +323,7 @@ Gassst -d tmp.fna -i gene_primer_out/Microcystis_aeruginosa.eryG_2.Microcystis_a
   detection, followed by analyses (SNPs only).
   Single nucleotide polymorphisms (SNPs) with Phred quality score ≥30 were
   identified in each isolate using SAMTools.
+- genokeeper：[genokeeper](https://github.com/genokeeper/genokeeper) - Personal whole-genome analysis on an Apple-silicon Mac: aligns 30x FASTQ to GRCh38, calls SNPs and indels with DeepVariant and grades each genotype by error rates measured on Genome in a Bottle (HG002-HG004), then reports ClinVar, carrier, pharmacogenomic and polygenic findings. Reads from an original DNBSEQ-T7 run only (Illumina not yet). Research and educational use only; not a medical device.
 
 ## 9、SV、SNV
 
