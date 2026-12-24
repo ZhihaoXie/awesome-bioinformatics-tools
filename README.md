@@ -846,5 +846,3 @@ B)De Bruijn Graph(DBG) methods(use some form of K-mer graph)\
 C)Greey graph alogorithms（use OLC or DBG）
 
 软件：SSAKE、SHARCGS、VCAKE
-
-- Peptide Lab Calculators：[Peptide Lab Calculators](https://github.com/gaogao145/peptide-lab-calculators) - Molecular weight from sequence, molarity and dilution (C1V1=C2V2) calculators in a single HTML file, no 
