@@ -5,9 +5,6 @@ A curated list of awesome Bioinformatics software, tools and resources.
 ## 1、质量控制Quality Control
 
 - FastQC：[FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/)
-- Peptide QC：[Peptide QC](https://github.com/PeptidoMexico/peptidomexico-open-science) - Sequence composition, elemental formula, mass, charge, pI and hydropathy.
-- Peptide Lab Calculators：[Peptide Lab Calculators](https://github.com/gaogao145/peptide-lab-calculators) - Molecular weight from sequence, molarity and dilution (C1V1=C2V2) calculators in a single HTML file, no install.
-- BioSyn: [BioSyn](https://biosyn-inc.com) - 32 free browser-local molecular biology calculators for molarity, dilution, primer Tm, PCR, cell culture and cloning, with formulas and sources shown on every tool.
 - Fastx-toolkit：[Fastx-toolkit](http://hannonlab.cshl.edu/fastx_toolkit/)
 - PrinSeq：[PrinSeq](http://prinseq.sourceforge.net/)
 - <s>FastUniq：[FastUniq](https://sourceforge.net/projects/fastuniq/) - 将多个fastq合并为2个文件，同时去掉重复序列（duplicates）。（注意，fastuniq 不能读取 fastq gzip 压缩文件，需解压。）</s>
@@ -783,13 +780,19 @@ Antimicrobial Resistance Gene Database：
 
 - github.com：[github.com](https://github.com/connerlambden/bgpt-mcp) - BGPT API - REST/Python and MCP scientific paper search returning structured experimental evidence, limitations, conflicts of interest, and data/code availability fields. MCP server for searching scientific papers with full-text experimental data. Supports SSE and Streamable HTTP endpoints.
 
-## 44、其他工具
+## 44、Calculators of molecular biology
 
-- PathSeq：[PathSeq](https://software.broadinstitute.org/gatk/blog?id=23205) - 用PathSeq进行跨物种污染识别
-  [链接](ftp://ftp.broadinstitute.org/bundle/pathseq/)
+- Peptide QC：[Peptide QC](https://github.com/PeptidoMexico/peptidomexico-open-science) - Sequence composition, elemental formula, mass, charge, pI and hydropathy.
+- Peptide Lab Calculators：[Peptide Lab Calculators](https://github.com/gaogao145/peptide-lab-calculators) - Molecular weight from sequence, molarity and dilution (C1V1=C2V2) calculators in a single HTML file, no install.
+- BioSyn: [BioSyn](https://biosyn-inc.com) - 32 free browser-local molecular biology calculators for molarity, dilution, primer Tm, PCR, cell culture and cloning, with formulas and sources shown on every tool.
 - SeqBench：[SeqBench](https://seqbench.com/) - A browser-based toolbox for everyday DNA, RNA, and protein sequence tasks.
-- COSMolKit：[COSMolKit](https://github.com/cosmol-studio/COSMolKit) - Molecular graph, SMILES, SDF, InChI, SMARTS, fingerprint, descriptor, conformer, force-field, and structure utilities. Documentation: [文档](https://kit.cosmol.org/) Web tools: [工具](https://tools.cosmol.org/) PyPI: [PyPI](https://pypi.org/project/cosmolkit/) , crates.io: [crates.io](https://crates.io/crates/cosmolkit)
 - SeqChem：[SeqChem](https://seqandchem.com) - Free browser-based chemistry and bioinformatics tools for chemical format conversion, molecular properties, 2D/3D structure visualisation, and sequence tasks such as translation, reverse complement, primer Tm and DNA or protein molecular weight.
+
+## 45、其他工具
+
+- PathSeq：[PathSeq](https://software.broadinstitute.org/gatk/blog?id=23205) - Cross-species pollution identification using PathSeq
+  [链接](ftp://ftp.broadinstitute.org/bundle/pathseq/)
+- COSMolKit：[COSMolKit](https://github.com/cosmol-studio/COSMolKit) - Molecular graph, SMILES, SDF, InChI, SMARTS, fingerprint, descriptor, conformer, force-field, and structure utilities. Documentation: [文档](https://kit.cosmol.org/) Web tools: [工具](https://tools.cosmol.org/) PyPI: [PyPI](https://pypi.org/project/cosmolkit/) , crates.io: [crates.io](https://crates.io/crates/cosmolkit)
 - spatial-continuum-translational：[spatial-continuum-translational](https://github.com/Lukecele/spatial-continuum-translational) - Reproducible Python and CLI research extensions for an explicit, uncalibrated GIST phenotype profile, with validated TSV/CSV/JSON inputs and deterministic component outputs. Research-only; not a clinical predictor. DOI: [DOI](https://doi.org/10.21203/rs.3.rs-11633521/v1) Research hub: [页面](https://lucacelebrano.me/)
 - Genome-to-Genome Distance Calculator (GGDC)：[Genome-to-Genome Distance Calculator (GGDC)](http://ggdc.dsmz.de/distcalc2.php) - 计算calculated DNA–DNA hybridization (DDH) value。
 - MinCED：[MinCED](https://github.com/ctSkennerton/minced) - CRISPRs检测
@@ -803,15 +806,11 @@ Antimicrobial Resistance Gene Database：
 
 一些高校、研究所也有整理软件工具列表，如：
 
-- wiki.gacrc.uga.edu：[wiki.gacrc.uga.edu](https://wiki.gacrc.uga.edu/wiki/Main_Page)
-- wiki.rc.ufl.edu：[wiki.rc.ufl.edu](https://wiki.rc.ufl.edu/doc/Category:Software)
 - vcru.wisc.edu：[vcru.wisc.edu](http://www.vcru.wisc.edu/simonlab/bioinformatics/programs/index.html)
-
-一些论坛也有类似的讨论帖，如 [链接](http://seqanswers.com/wiki/Software)
 
 我个人推荐一个网站，上面有很多的工具说明：[omictools](https://omictools.com/)
 
-## 45、一些说明（小技巧）
+## 46、Some instructions (tips)
 
 适合于NGS数据的基因组组装软件
 
@@ -839,7 +838,7 @@ Antimicrobial Resistance Gene Database：
 
 A）overlap/layout/Consensus(OLC)methods (rely on an overlap graph)
 
-软件有：CABOG 、Newbler、Shorty、Edena
+软件：CABOG 、Newbler、Shorty、Edena
 
 B)De Bruijn Graph(DBG) methods(use some form of K-mer graph)\
 
